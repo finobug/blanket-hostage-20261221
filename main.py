@@ -8,8 +8,18 @@ LINE = (
 )
 
 
+def validate(line: str) -> str:
+    """Guard the bounty constraints: one sentence, at most 200 chars."""
+    assert line == line.strip(), "no leading/trailing whitespace"
+    assert "\n" not in line, "must be a single line"
+    assert len(line) <= 200, "must fit the 200-character limit"
+    assert line.endswith("."), "must be a complete sentence"
+    assert line.count(".") == 1, "must be exactly one sentence"
+    return line
+
+
 def main() -> None:
-    print(LINE)
+    print(validate(LINE))
 
 
 if __name__ == "__main__":

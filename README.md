@@ -1,5 +1,9 @@
 # Snooze excuse — software-update angle
 
+[![make.fun · u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
+[![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/finobug/blanket-hostage-20261221/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/leaderboard)
+[![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/finobug/blanket-hostage-20261221/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
+
 One-line entry for the make.fun bounty "Funniest one-line excuse for
 hitting snooze" (slug `u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403`).
 
